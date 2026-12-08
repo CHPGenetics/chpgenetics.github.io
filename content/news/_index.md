@@ -12,9 +12,8 @@ view: 2
 #  caption: ""
 #  image: "research.jpg"
 ---
-- 11/2026 Our lab (with Dr. Torok) received new funding from the Scleroderma Research Foundation to study 
+- 11/2026 Our lab (with Dr. Torok) received new funding from the Scleroderma Research Foundation to study Autologous Stem Cell Transplantation in Juvenile Systemic Sclerosis using single cell Multiomics.
 
-  Autologous Stem Cell Transplantation in Juvenile Systemic Sclerosis using single cell Multiomics.
 - 09/2026 Dr. Chen received the Pediatric Discovery Award (Basic Science) from the Department of Pediatrics, UPMC Children's Hospital of Pittsburgh.
 - 05/2026 Congratulations to Chongyue Zhao and Tianhao Liu on the publication of their STARS study in [*Nature Communications*](https://www.nature.com/articles/s41467-026-72872-0), introducing a deep learning framework to reconstruct single-cell-level gene expression from spatial transcriptomics data across resolutions.
 - 04/2026 Congratulations to Soyeon Kim on the publication of her study on causal mediation analyses of DNA methylation on gene expression through genetic anchors in asthma in [*Science Advances*](https://www.science.org/doi/full/10.1126/sciadv.ady3555).
