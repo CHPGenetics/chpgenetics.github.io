@@ -66,6 +66,8 @@ subtitle = ""
  # CSS class.
  css_class = ""
 +++
+- 12/2026 Congratulations to Molin Yue and Dr. Kristina Gaietto on the publication of their study in [*JAMA Pediatrics*](https://jamanetwork.com/journals/jamapediatrics/article-abstract/2857466), identifying T helper 1-high nasal transcriptomic profiles in youths with asthma.
+
 - 11/2026 Our lab (with Dr. Torok) received new funding from the Scleroderma Research Foundation to study Autologous Stem Cell Transplantation in Juvenile Systemic Sclerosis using single cell Multiomics.
 
 - 09/2026 Dr. Chen received the Pediatric Discovery Award (Basic Science) from the Department of Pediatrics, UPMC Children's Hospital of Pittsburgh.
